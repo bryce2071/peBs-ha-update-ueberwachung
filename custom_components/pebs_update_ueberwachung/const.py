@@ -4,7 +4,7 @@ from __future__ import annotations
 
 DOMAIN = "pebs_update_ueberwachung"
 NAME = "peBs Update-Überwachung"
-VERSION = "1.7.1"
+VERSION = "1.7.2"
 
 # Karte (wird von der Integration ausgeliefert und auf allen Dashboards geladen)
 STATIC_URL = "/pebs_update_ueberwachung_dateien"
